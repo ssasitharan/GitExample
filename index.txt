@@ -1,0 +1,2 @@
+1. What is constructor in java?
+Answer: It is used to initialize objects.
